@@ -217,5 +217,14 @@ body:has(.modal[style*="block"],.modal-request[style*="flex"],dialog[open]){over
 .profile-container .card .info{position:static;height:auto;min-height:70px;display:grid;align-content:center;border-radius:0;color:#151515}
 .profile-container .card img,.profile-container .card:hover img{height:auto;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 10%;border-radius:0}
 .profile-container .card:hover img,.profile-container .card:focus-visible img{filter:none}
-@media(hover:none){.profile-container .card img{filter:none}}
 @media(max-width:800px){.card .title{margin-bottom:4px}}
+/* Keep the violet card visible behind the transparent portraits. */
+.profile-container .card {background:#9e9adf}
+.profile-container .card img {filter:grayscale(1);transition:filter .25s}
+.profile-container .card:is(:hover,:focus-visible,:active) img {filter:none}
+.profile-container .prince img,.profile-container .prince:hover img {object-fit:contain;object-position:50% bottom}
+.prince-layout>img,.team-avatars img.prince-mini {background:#9e9adf}
+.prince-layout>img {object-fit:contain;object-position:50% bottom}
+@media(prefers-reduced-motion:reduce){.profile-container .card img{transition:none}}
+.profile-container .prince img {transform:scale(1.17);transform-origin:50% 8%}
+.profile-container .prince .info {z-index:1}

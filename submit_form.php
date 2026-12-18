@@ -38,7 +38,7 @@ $stmt->bind_param(
 );
 
 if ($stmt->execute()) {
-    header("Location: techbestie_main.html?success=1");
+    header("Location: TECHBESTIE_MAIN.html?success=1");
     exit();
 } else {
     echo "Error: " . $stmt->error;
