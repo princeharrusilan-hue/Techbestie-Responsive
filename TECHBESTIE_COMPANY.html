@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Bestie</title>
+    <link rel="stylesheet" href="TECHBESTIE_MAIN.css">
+    <link rel="icon" href="Resources/TECH BESTIE Favicon.ico">
+    <script src="TECHBESTIE_MAIN.js" defer></script>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="nav-items">
+            <div class="logo-icon">
+                <img src="Resources/Logo (No Background).png" alt="Tech Bestie Logo">
+            </div>
+            <a href="TECHBESTIE_MAIN.html" target="_self"><h1 class="brand-name">TECH<span>BESTIE</span></h1></a>
+
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="pages">Menu</button>
+            <ul class="nav-links" id="pages">
+                <li><a href="TECHBESTIE_MAIN.html" target="_self">Home</a></li>
+                <li><a aria-current="page" href="TECHBESTIE_COMPANY.html" target="_self">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html" target="_self">Team</a></li>
+                <li><a href="TECHBESTIE_FAQS.html" target="_self">FAQS</a></li>
+            </ul>
+
+            <div class="button-container">
+                <button id="openModal" class="icon-bg">
+                    <img src="Resources/envelope-light.svg" alt="Request service" class="envelope_open"> <span>Request Service</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- COMPANY -->
+
+    <div class="company-header">
+        <h1>Our Mission, Vision & Values</h1>
+        <p>The foundation that shapes our direction, decisions, and dedication to <br>
+            every project we take on.</p>
+    </div>
+
+    <div class="company-container">
+        <div class="company-mission">
+            <img src="Resources/target-duotone.svg" alt="Mission-Logo">
+            <h1>MISSION</h1>
+            <p>To provide an innovative and dependable technology solutions that helps individuals succeed and
+                emerge in digital world. <br> <br>We stand firmly by the highest standards of <span>INTEGRITY</span>, building a foundation 
+            of <span>CREATIVITY</span>, and consistently pursuing <span>EXCELLENCE</span> in every project we pursue.</p>
+        </div>
+
+        <div class="company-vision">
+            <img src="Resources/eye-duotone.svg" alt="Vision-Logo">
+            <h1>VISION</h1>
+            <p>Our vision is to be a globally competitive corporation in technological innovation. <br> <br> We aim to be recognized 
+                for our <span>INTEGRITY</span>, inspired by <span>CREATIVITY</span>, and defined by our commitment to 
+                <span>EXCELLENCE</span> in assisting businesses and organizations in unleash their greatest potential.</p>
+        </div>
+
+        <div class="company-values">
+            <img src="Resources/hand-coins-duotone.svg" alt="Values-Logo">
+            <h1>VALUES</h1>
+            <p><span>INTEGRITY</span> is at the heart of every client partnership, driven by our commitment. <br> <br>
+                <span>CREATIVITY</span> fuels innovation and user-focused design. <br> <br>
+                <span>EXCELLENCE</span> ensures we deliver high-quality solutions that build a strong reputation and 
+                attract business clients.</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer">
+        <div class="logo">
+            <img src="Resources/Logo (No Background).png">
+            <h3>TECH <span>BESTIE</span></h3>
+        </div>
+                <p class="subtext">
+                    Tech Bestie offers smart solutions in web, mobile, IT, <br>
+                    and data to help your business thrive.
+                </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>ABOUT US</h4>
+            <ul>
+                <li><a href="TECHBESTIE_COMPANY.html">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html">Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SUPPORT</h4>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SOCIALS</h4>
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank"><i><img src="Resources/facebook-logo.svg"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i><img src="Resources/instagram-logo.svg"></i></a>
+                <a href="https://www.x.com/" target="_blank"><i><img src="Resources/x-logo.svg"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank"><i></i><img src="Resources/tiktok-logo.svg"></a>
+            </div>
+            <div class="footer-contact">
+            <p>techbestie@gmail.com</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+        
+        <div class="footer-container">
+            <p>2025 - All Rights Reserved</p>
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms & Conditions</a>
+            </p>
+        </div>
+
+    <!-- REQUEST SERVICE 5 -->
+    <div id="myModal" class="modal-request">
+        <div class="modal-content-request" role="dialog" aria-modal="true" aria-label="Request service">
+            <button type="button" aria-label="Close" class="close-btn" id="closeModal">&times;</button>
+            <div class="katawan">
+                <div class="container-request">
+                    <div class="form-box">
+                        <h2><span class="highlight">TOGETHER</span>, WE CAN BRING<br />YOUR VISION TO LIFE</h2>
+                        <form id="visionForm" action="submit_form.php" method="POST">
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="FirstName" name="first_name" type="text" placeholder="First Name" required />
+                                <label for="FirstName">First Name <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="LastName" name="last_name" type="text" placeholder="Last Name" required />
+                                <label for="LastName">Last Name <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="Phone" name="phone_number" type="tel" placeholder="+63 -----------" required />
+                                <label for="Phone">Phone Number <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="Email" name="email" type="email" placeholder="example@gmail.com" required />
+                                <label for="Email">Email <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <select id="Service" name = "service" required>
+                                <option disabled selected>Choose Service</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Mobile App Development">Mobile App Development</option>
+                                <option value="IT Support Services">IT Support Services</option>
+                                <option value="Data Analytics Services">Data Analytics Services</option>
+                                </select>
+                                <label>Service <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <select id="Budget" name="budget" required>
+                                <option disabled selected>Please Select</option>
+                                <option value="$300 - $500">$300 - $500</option>
+                                <option value="$500 - $1000">$500 - $1000</option>
+                                <option value="$1000+">$1000+</option>
+                                </select>
+                                <label>Budget <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-field">
+                            <textarea id="Description" name="description" placeholder="How can we help you?" required></textarea>
+                            <label for="Description">Description <span class="required">*</span></label>
+                            </div>
+                            <button id="submit" type="submit">SUBMIT<img class="plain" src="Resources/paper-plane-tilt.svg" alt="send"></button>
+                        </form>
+                    </div>
+                        <div class="image-box">
+                            <img src="Resources/Logo (No Background).png" alt="Tech Icon" />
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

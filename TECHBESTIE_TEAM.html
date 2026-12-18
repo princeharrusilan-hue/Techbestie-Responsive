@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Bestie</title>
+    <link rel="icon" href="Resources/TECH BESTIE Favicon.ico">
+    <link rel="stylesheet" href="TECHBESTIE_MAIN.css">
+    <script src="TECHBESTIE_MAIN.js" defer></script>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="nav-items">
+            <div class="logo-icon">
+                <img src="Resources/Logo (No Background).png" alt="Tech Bestie Logo">
+            </div>
+            <a href="TECHBESTIE_MAIN.html" target="_self"><h1 class="brand-name">TECH<span>BESTIE</span></h1></a>
+
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="pages">Menu</button>
+            <ul class="nav-links" id="pages">
+                <li><a href="TECHBESTIE_MAIN.html" target="_self">Home</a></li>
+                <li><a href="TECHBESTIE_COMPANY.html" target="_self">Company</a></li>
+                <li><a aria-current="page" href="TECHBESTIE_TEAM.html" target="_self">Team</a></li>
+                <li><a href="TECHBESTIE_FAQS.html" target="_self">FAQS</a></li>
+            </ul>
+
+            <div class="button-container">
+                <button id="openModal" class="icon-bg">
+                    <img src="Resources/envelope-light.svg" alt="Request service" class="envelope_open"> <span>Request Service</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER TEXT -->
+    <div class="header-section">
+        <h1 class="headertext1">Meet Our Team</h1>
+        <p class="team-subtext">A passionate team of developers, analysts, and IT experts ready to bring<br>
+            your ideas to life.</p>
+    </div>
+
+    <div class="profile-container">
+        <div class="row">
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('dex-modal')">
+                <img src="Resources/DEX FORMAL.png" alt="Member: Dex">
+                <div class="info">
+                    <p class="title">Front-end Developer</p>    
+                    <h2 class="name">Ramon Christopher Dequito</h2>
+                </div>
+            </div>
+
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('zack-modal')">
+                <img src="Resources/ZACK FORMAL.png" alt="Member: Zack">
+                <div class="info">
+                    <p class="title">Back-end Developer</p>
+                    <h2 class="name">Zack Gregori Ogena</h2>
+                </div>
+            </div>
+
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('chad-modal')">
+                <img src="Resources/CHAD FORMAL.png" alt="Member: Chad">
+                <div class="info">
+                    <p class="title">IT Support Specialist</p>
+                    <h2 class="name">Chad Merick Pableo</h2>
+                </div>
+            </div>
+
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('dar-modal')">
+                <img src="Resources/DAR FORMAL.png" alt="Member: Dar">
+                <div class="info">
+                    <p class="title">UI/UX Designer</p>
+                    <h2 class="name">Daren Tagud</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="row second-row">
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('lj-modal')">
+                <img src="Resources/LJ FORMAL.png" alt="Member: LJ">
+                <div class="info">
+                    <p class="title">Data Analyst</p>
+                    <h2 class="name">Luisa Jane Araojo</h2>
+                </div>
+            </div>
+
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('gen-modal')">
+                <img src="Resources/GEN FORMAL.png" alt="Member: Gen">
+                <div class="info">
+                    <p class="title">Front-end Developer</p>
+                    <h2 class="name">Genesis Saliedo</h2>
+                </div>
+            </div>
+            
+            <div class="card" tabindex="0" role="button" aria-haspopup="dialog" onclick="openModal('ian-modal')">
+                <img src="Resources/IAN FORMAL.png" alt="Member: Ian">
+                <div class="info">
+                    <p class="title">Front-end Developer</p>
+                    <h2 class="name">Mark Ian Sta.maria</h2>
+                </div>
+            </div>
+            <button class="card prince" type="button" aria-haspopup="dialog" aria-controls="prince-modal" onclick="document.getElementById('prince-modal').showModal()">
+                <img src="Resources/Prince.webp" alt="">
+                <span class="info"><span class="title">Full-Stack Developer</span><strong class="name">Prince Harry A. Silan</strong></span>
+            </button>
+        </div>
+    </div>
+
+
+    <!-- Modals -->
+    <dialog id="prince-modal" aria-labelledby="prince-name">
+        <form method="dialog"><button aria-label="Close profile" autofocus>×</button></form>
+        <div class="prince-layout">
+            <img src="Resources/Prince.webp" alt="Prince Harry A. Silan">
+            <section>
+                <strong>TECH<span>BESTIE</span></strong>
+                <h2 id="prince-name">Prince Harry A. Silan</h2>
+                <b>Full-Stack Developer</b>
+                <h3>My role</h3>
+                <p>I build responsive web pages, connect forms to the database, and test how each feature works on phones and desktops.</p>
+                <h3>Skills</h3>
+                <ul><li>PHP &amp; Laravel</li><li>MySQL</li><li>HTML &amp; CSS</li><li>JavaScript</li><li>UI design</li></ul>
+                <h3>Projects</h3>
+                <a href="https://github.com/princeharrusilan-hue/Voting_System_ChainVote" target="_blank" rel="noopener">ChainVote ↗</a>
+                <a href="https://github.com/princeharrusilan-hue/Folio_StudentPortal_MockDesign" target="_blank" rel="noopener">Folio ↗</a>
+            </section>
+        </div>
+    </dialog>
+
+
+    <!-- DEX PROFILE -->
+    <div id="dex-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/DEX FORMAL.png" alt="dex">
+
+                <div class="profession-tray-dex">
+                    <p>FRONT-END <span>DEVELOPER</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('dex-modal')">&times;</button>
+            
+            <div class="info-dex">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>DEX</H1>
+                <div class="description-dex">    
+                    <p>Hello I'm <span>Ramon Christopher Dequito</span> an undergrad programmer, 
+                        who pursue his dream of becoming a web developer. <br> <br> I am a person who loves to explore, 
+                        try  things, and improve. Talented and innovative web developer known for my skills in 
+                        front-end and back-end technologies. I have a passion for building seamless, user-friendly 
+                        digital experiences. I'm two steps ahead.</p>
+                </div>
+
+                <div class="tools-dex">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/html.png" class="htmltool" alt="html">
+                    <img src="Resources/css.png" class="csstool" alt="css">
+                    <img src="Resources/js.png" class="jsstool" alt="js">
+                </div>
+            </div>
+            
+            <div class="socials-dex">
+                <div class="sample-dex">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:ramon.dequito0804@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>ramon.dequito0804</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09603047525</span>
+                    </a>
+                    <a href="https://www.instagram.com/yur.dexy/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@yur.dexy</span>
+                    </a>
+
+                    <div class="skills-container-dex">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Attention to Details</li>
+                            <li>Ability to work under pressure</li>
+                            <li>Creativity</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-dex">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-dex" alt="be">
+                        <h4>behance.net/yur.dexy</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ZACK PROFILE -->
+    <div id="zack-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <audio id="zack-modal-audio" src="Resources/CUP OF JOE 'MULTO' Chorus Lyrics.mp3" type="audio/mpeg"></audio>
+            <div class="img-tray">
+                <img src="Resources/ZACK PIC 2.png" alt="zack">
+
+                <div class="profession-tray-zack">
+                    <p>BACK-END <span>DEVELOPER</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('zack-modal')">&times;</button>
+            
+            <div class="info-zack">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>ZACK</H1>
+                <div class="description-zack">    
+                    <p>Hello I'm <span>Zack Gregori Ogena</span> an backend development. I have a strong interest in creating robust, scalable, 
+                        and secure server-side applications. I gained hands-on experience with technologies such as PHP,
+                        MySQL, Node.js, and Python, and developed a solid foundation in databases, APIs, and server management.<br> <br>
+
+                        I enjoy solving complex problems and continuously learning new tools and best practices in software development.</p>
+                </div>
+
+                <div class="tools-zack">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/php.png" class="phptool" alt="php">
+                    <img src="Resources/mysql.png" class="mysqltool" alt="mysql">
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/js.png" class="jsstool" alt="js">
+                </div>
+            </div>
+
+            <div class="socials-zack">
+                <div class="sample-zack">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:mizu11th@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>mizu11th</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09914846214</span>
+                    </a>
+                    <a href="https://www.instagram.com/zackooriii/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@zackoorii</span>
+                    </a>
+
+                    <div class="skills-container-zack">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Mag tiis</li>
+                            <li>Yearning</li>
+                            <li>Good at Suppressing Emotions</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-zack">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-zack" alt="be">
+                        <h4>behance.net/zackoorii</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- CHAD PROFILE -->
+    <div id="chad-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/CHAD FORMAL.png" alt="chad">
+
+                <div class="profession-tray-chad">
+                    <p>IT SUPPORT<br><span>SPECIALIST</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('chad-modal')">&times;</button>
+            
+            <div class="info-chad">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>CHAD</H1>
+                <div class="description-chad">    
+                    <p>Hello I'm <span>Chad Merick Pableo</span> an IT Specialist with a strong background in both software and hardware. 
+                        I specialize in troubleshooting technical issues, maintaining and upgrading systems, 
+                        and implementing efficient software solutions. My goal is to ensure that technology works seamlessly 
+                        for individuals and businesses.</p>
+                </div>
+
+                <div class="tools-chad">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/html.png" class="htmltool" alt="html">
+                    <img src="Resources/css.png" class="csstool" alt="css">
+                    <img src="Resources/js.png" class="jsstool" alt="js">
+                </div>
+            </div>
+
+            <div class="socials-chad">
+                <div class="sample-chad">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:chanopableo@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>chanopableo</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09458496205</span>
+                    </a>
+                    <a href="https://www.instagram.com/zen.chano/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@zen.chano</span>
+                    </a>
+
+                    <div class="skills-container-chad">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Adaptability</li>
+                            <li>Encoding/Decoding Proficiency</li>
+                            <li>Analytical Reasoning</li>
+                            <li>Team Oriented</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-chad">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-chad" alt="be">
+                        <h4>behance.net/zen.chano</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- DAR PROFILE -->
+    <div id="dar-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/DAR FORMAL.png" alt="dar">
+
+                <div class="profession-tray-dar">
+                    <p>UI/UX <span>DESIGNER</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('dar-modal')">&times;</button>
+            
+            <div class="info-dar">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>DAR</H1>
+                <div class="description-dar">    
+                    <p>Hello I'm <span>Daren Tagud</span> an UI/UX designer with a passion for crafting intuitive and engaging 
+                        digital experiences. Skilled in user research, wireframing, prototyping, and interaction design, I excel 
+                        at transforming complex challenges into thoughtful, user-centric solutions. <br> <br>
+                        My mission is to align user needs with business goals, creating interfaces that are both visually 
+                        appealing and functionally effective.</p>
+                </div>
+
+                <div class="tools-dar">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/figma.png" class="figmatool" alt="figma">
+                    <img src="Resources/Adobe Illustrator CC Icon.svg" class="aitool" alt="ai">
+                    <img src="Resources/Adobe XD CC.svg" class="xdtool" alt="xd">
+                    <img src="Resources/Adobe Photoshop CC Rounded.svg" class="pstool" alt="ps">
+                    <img src="Resources/sketch.svg" class="sketchtool" alt="sketch">
+                </div>
+            </div>
+
+            <div class="socials-dar">
+                <div class="sample-dar">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:renuruu0@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>renuruu0</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09605406205</span>
+                    </a>
+                    <a href="https://www.instagram.com/renuruu/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@renuruu</span>
+                    </a>
+
+                    <div class="skills-container-dar">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Wireframing</li>
+                            <li>Prototyping</li>
+                            <li>Visual Design</li>
+                            <li>User Research</li>
+                            <li>Usability Testing</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-dar">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-dar" alt="be">
+                        <h4>behance.net/renuruu</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- LJ PROFILE -->
+    <div id="lj-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/LJ FORMAL.png" alt="LJ">
+            <div class="profession-tray-lj">
+                    <p>DATA <span>ANALYST</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('lj-modal')">&times;</button>
+            
+            <div class="info-lj">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>LJ</H1>
+                <div class="description-lj">    
+                    <p>Hello I'm <span>Luisa Jane Araojo</span> a Data Analyst who is greatly passionate 
+                        on applying data to assist business development and drive informed decision-making, 
+                        and I have an exceptional capacity to transform data into significant stories. <br> <br>
+                        I am looking forward to contribute my technological proficiency and problem-solving 
+                        abilities to a vibrant team and assist companies in making data-driven decisions that 
+                        boost productivity and effectiveness.</p>
+                </div>
+
+                <div class="tools-lj">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/mysql.png" class="mysqltool" alt="mysql">
+                    <img src="Resources/Microsoft_Excel-Logo.wine.svg" class="exceltool" alt="excel">
+                    <img src="Resources/css.png" class="csstool" alt="css">
+                </div>
+            </div>
+
+            <div class="socials-lj">
+                <div class="sample-lj">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:ljanearaojo110@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>ljanearaojo11</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09691813132</span>
+                    </a>
+                    <a href="https://www.instagram.com/luwisadyaneee/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@luwisadyaneee</span>
+                    </a>
+
+                    <div class="skills-container-lj">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Data Visualization</li>
+                            <li>Data Management</li>
+                            <li>Collaboration</li>
+                            <li>Communication</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-lj">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-lj" alt="be">
+                        <h4>behance.net/ljane11</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="gen-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/GEN FORMAL.png" alt="">
+            <div class="profession-tray-gen">
+                    <p>FRONT-END <span>DEVELOPER</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('gen-modal')">&times;</button>
+            
+            <div class="info-gen">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>GEN</H1>
+                <div class="description-gen">    
+                    <p>Hello I'm <span>Genesis Saliedo</span> a Passionate front-end developer 
+                        with a strong focus on creating clean, responsive, and user-friendly interfaces. <br> <br>
+                        Skilled in HTML, CSS, JavaScript, and modern frameworks, with a keen eye for design 
+                        and user experience.</p>
+                </div>
+
+                <div class="tools-gen">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/html.png" class="htmltool" alt="html">
+                    <img src="Resources/js.png" class="jsstool" alt="js">
+                    <img src="Resources/css.png" class="csstool" alt="css">
+                </div>
+            </div>
+
+            <div class="socials-gen">
+                <div class="sample-gen">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:gensaliedo@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>gensaliedo</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09168584849</span>
+                    </a>
+                    <a href="https://www.instagram.com/im.prttyby/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@im.prttyby</span>
+                    </a>
+
+                    <div class="skills-container-gen">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Marunong sa gawaing bahay</li>
+                            <li>Magaling magrelapse</li>
+                            <li>Basic math skills</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-gen">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-gen" alt="be">
+                        <h4>behance.net/im.prttyby</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="ian-modal" class="modal">
+        <div class="modal-content" role="dialog" aria-modal="true" aria-label="Team profile">
+            <div class="img-tray">
+                <img src="Resources/IAN FORMAL.png" alt="">
+            <div class="profession-tray-ian">
+                    <p>FRONT-END <span>DEVELOPER</span></p>
+                </div>
+            </div>
+
+            <button type="button" aria-label="Close" class="close-modal" onclick="closeModal('ian-modal')">&times;</button>
+            
+            <div class="info-ian">
+                <h2>TECH <span>BESTIE</span></h2>
+                <h1>IAN</H1>
+                <div class="description-ian">    
+                    <p>Hello I'm <span>Mark Ian Sta.maria</span> and I'm 18 y.o living in Brgy. Cabuco Trece 
+                        Martires Cavite. Currently studying at Cavite state university in information 
+                        technology course i am hardworking and always ready to learn..</p>
+                </div>
+
+                <div class="tools-ian">
+                    <h3>SOFTWARE</h3>
+                    <img src="Resources/python.png" class="pythontool" alt="python">
+                    <img src="Resources/java.png" class="javatool" alt="java">
+                    <img src="Resources/html.png" class="htmltool" alt="html">
+                    <img src="Resources/js.png" class="jsstool" alt="js">
+                    <img src="Resources/css.png" class="csstool" alt="css">
+                </div>
+            </div>
+
+            <div class="socials-ian">
+                <div class="sample-ian">
+                    <h3>SOCIALS</h3>
+                    <a href="mailto:ianstamaria6@gmail.com" target="_blank">
+                        <img src="Resources/envelope-duotone.svg" class="socials-container" alt="email">
+                        <span>ianstamaria6</span>
+                    </a>
+                    <a href="#" target="_blank">
+                        <img src="Resources/phone-duotone.svg" class="socials-container" alt="phone">
+                        <span>09510545877</span>
+                    </a>
+                    <a href="https://www.instagram.com/im.prttyby/" target="_blank">
+                        <img src="Resources/instagram-logo-duotone.svg" class="socials-container" alt="ig">
+                        <span>@Kianzzzz17</span>
+                    </a>
+
+                    <div class="skills-container-ian">
+                        <h3>SKILLS</h3>
+                        <ul>
+                            <li>Problem Solving</li>
+                            <li>Communication</li>
+                            <li>Critical Thinking</li>
+                        </ul>
+                    </div>
+
+                    <div class="portfolio-ian">
+                        <h3>PORTFOLIO</h3>
+                        <img src="Resources/behance-logo.svg" class="behance-ian" alt="be">
+                        <h4>behance.net/Kianzzzz17</h4>
+                    </div>
+                </div>
+            </div> 
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer">
+        <div class="logo">
+            <img src="Resources/Logo (No Background).png">
+            <h3>TECH <span>BESTIE</span></h3>
+        </div>
+                <p class="subtext">
+                    Tech Bestie offers smart solutions in web, mobile, IT, <br>
+                    and data to help your business thrive.
+                </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>ABOUT US</h4>
+            <ul>
+                <li><a href="TECHBESTIE_COMPANY.html">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html">Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SUPPORT</h4>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SOCIALS</h4>
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank"><i><img src="Resources/facebook-logo.svg"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i><img src="Resources/instagram-logo.svg"></i></a>
+                <a href="https://www.x.com/" target="_blank"><i><img src="Resources/x-logo.svg"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank"><i></i><img src="Resources/tiktok-logo.svg"></a>
+            </div>
+            <div class="footer-contact">
+            <p>techbestie@gmail.com</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+        
+        <div class="footer-container">
+            <p>2025 - All Rights Reserved</p>
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms & Conditions</a>
+            </p>
+        </div>
+
+        <!-- REQUEST SERVICE 5 -->
+    <div id="myModal" class="modal-request">
+        <div class="modal-content-request" role="dialog" aria-modal="true" aria-label="Request service">
+            <button type="button" aria-label="Close" class="close-btn" id="closeModal">&times;</button>
+            <div class="katawan">
+                <div class="container-request">
+                    <div class="form-box">
+                        <h2><span class="highlight">TOGETHER</span>, WE CAN BRING<br />YOUR VISION TO LIFE</h2>
+                        <form id="visionForm" action="submit_form.php" method="POST">
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="FirstName" name="first_name" type="text" placeholder="First Name" required />
+                                <label for="FirstName">First Name <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="LastName" name="last_name" type="text" placeholder="Last Name" required />
+                                <label for="LastName">Last Name <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="Phone" name="phone_number" type="tel" placeholder="+63 -----------" required />
+                                <label for="Phone">Phone Number <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="Email" name="email" type="email" placeholder="example@gmail.com" required />
+                                <label for="Email">Email <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <select id="Service" name = "service" required>
+                                <option disabled selected>Choose Service</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Mobile App Development">Mobile App Development</option>
+                                <option value="IT Support Services">IT Support Services</option>
+                                <option value="Data Analytics Services">Data Analytics Services</option>
+                                </select>
+                                <label>Service <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <select id="Budget" name="budget" required>
+                                <option disabled selected>Please Select</option>
+                                <option value="$300 - $500">$300 - $500</option>
+                                <option value="$500 - $1000">$500 - $1000</option>
+                                <option value="$1000+">$1000+</option>
+                                </select>
+                                <label>Budget <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-field">
+                            <textarea id="Description" name="description" placeholder="How can we help you?" required></textarea>
+                            <label for="Description">Description <span class="required">*</span></label>
+                            </div>
+                            <button id="submit" type="submit">SUBMIT<img class="plain" src="Resources/paper-plane-tilt.svg" alt="send"></button>
+                        </form>
+                    </div>
+                        <div class="image-box">
+                            <img src="Resources/Logo (No Background).png" alt="Tech Icon" />
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

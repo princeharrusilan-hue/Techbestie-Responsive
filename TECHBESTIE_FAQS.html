@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Bestie</title>
+    <link rel="icon" href="Resources/TECH BESTIE Favicon.ico">
+    <link rel="stylesheet" href="TECHBESTIE_MAIN.css">
+    <script src="TECHBESTIE_MAIN.js" defer></script>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="nav-items">
+            <div class="logo-icon">
+                <img src="Resources/Logo (No Background).png" alt="Tech Bestie Logo">
+            </div>
+            <a href="TECHBESTIE_MAIN.html" target="_self"><h1 class="brand-name">TECH<span>BESTIE</span></h1></a>
+
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="pages">Menu</button>
+            <ul class="nav-links" id="pages">
+                <li><a href="TECHBESTIE_MAIN.html" target="_self">Home</a></li>
+                <li><a href="TECHBESTIE_COMPANY.html">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html">Team</a></li>
+                <li><a aria-current="page" href="TECHBESTIE_FAQS.html" target="_self">FAQS</a></li>
+            </ul>
+
+            <div class="button-container">
+                <div class="icon-bg">
+                    <a href="TECHBESTIE_MAIN.html#request">
+                        <img src="Resources/envelope-light.svg" alt="Request service" class="envelope_open"> <span>Request Service</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!--FAQs-->
+
+    <div class="faqs-section">
+        <div class=faqs-main> 
+            <h1 class="faqs-text1">Frequently Asked <span>Questions</span></h1>
+            <p class="faqs-text2"> Our <span>FAQs</span> section covers everything you need to know about our company, <br>
+                If you don't see your question here, feel free to reach out to us!
+            </p> 
+        </div>
+    </div>
+
+    <div class="faqs-container">
+        <div class="faqs-question">
+            <h1>Web Development</h1>
+            <div class="faq-item">
+                <input type="checkbox" id="q1" class="faq-toggle">
+                <label for="q1" class="q1">What technologies do you use for web development projects?</label>
+                <div class="faq-answer">
+                    <p>We use modern web technologies such as HTML5, CSS3, JavaScript, React, Vue.js, Node.js, PHP, 
+                        and various CMS platforms like WordPress, depending on your project needs.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q2" class="faq-toggle">
+                <label for="q2" class="q2">Can you help my small business with IT needs?</label>
+                <div class="faq-answer">
+                    <p>Absolutely! We specialize in providing scalable IT solutions tailored specifically for small businesses, helping you optimize operations and grow efficiently.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q3" class="faq-toggle">
+                <label for="q3" class="q3">Can you redesign our existing website and make it responsive?</label>
+                <div class="faq-answer">
+                    <p>Yes! We specialize in redesigning outdated websites to be mobile-friendly, fast, and aligned with 
+                        the latest design trends and usability standards.</p>
+                </div>
+            </div>
+
+            <h1>Mobile App Development</h1>
+            <div class="faq-item">
+                <input type="checkbox" id="q4" class="faq-toggle">
+                <label for="q4" class="q4">Do you build apps for both Android and iOS platforms?</label>
+                <div class="faq-answer">
+                    <p>Yes, we develop native and cross-platform mobile applications for both Android 
+                        and iOS using tools like Flutter, React Native, Kotlin, and Swift.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q5" class="faq-toggle">
+                <label for="q5" class="q5">What is your standard timeframe for completing a project?</label>
+                <div class="faq-answer">
+                    <p>Our standard timeframe for completing a project depends on the complexity and scope of the work. Generally, smaller projects can be completed within 2–4 weeks, while larger or more customized solutions may take several months.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q6" class="faq-toggle">
+                <label for="q6" class="q6">How do you ensure the performance and security of mobile app?</label>
+                <div class="faq-answer">
+                    <p>We conduct thorough performance testing, follow secure coding practices, and 
+                        integrate data encryption and secure API communication to protect your app and users.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="faqs-question">
+            <h1>IT Support Services</h1>
+            <div class="faq-item">
+                <input type="checkbox" id="q7" class="faq-toggle">
+                <label for="q7" class="q7">Do you provide 24/7 IT support for businesses?</label>
+                <div class="faq-answer">
+                    <p>Yes, we offer round-the-clock support packages to ensure your systems are 
+                        always monitored and critical issues are addressed immediately.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q8" class="faq-toggle">
+                <label for="q8" class="q8">Can you remotely troubleshoot hardware and software issues?</label>
+                <div class="faq-answer">
+                    <p>Definitely. Our team uses secure remote tools to quickly diagnose and resolve most 
+                        issues without needing an on-site visit.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q9" class="faq-toggle">
+                <label for="q9" class="q9">What’s included in your monthly IT support packages?</label>
+                <div class="faq-answer">
+                    <p>Our packages typically include helpdesk support, system monitoring, software 
+                        updates, data backup solutions, and basic cybersecurity protection.</p>
+                </div>
+            </div>
+
+            <h1>Data Analytics Services</h1>
+            <div class="faq-item">
+                <input type="checkbox" id="q10" class="faq-toggle">
+                <label for="q10" class="q10">How can data analytics help improve our business decisions?</label>
+                <div class="faq-answer">
+                    <p>Data analytics provides valuable insights into customer behavior, sales trends, and operational 
+                        performance—helping you make informed, data-driven decisions.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q11" class="faq-toggle">
+                <label for="q11" class="q11">Do you offer real-time data dashboards and reporting tools?</label>
+                <div class="faq-answer">
+                    <p>Yes, we build interactive dashboards using tools like Power BI, 
+                        Tableau, and Google Data Studio to give you real-time access to your key metrics.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <input type="checkbox" id="q12" class="faq-toggle">
+                <label for="q12" class="q12">Can you assist with setting up data pipelines and integrations?</label>
+                <div class="faq-answer">
+                    <p>Absolutely. We help design and implement data pipelines that gather, 
+                        clean, and integrate data from various sources to create a unified analytics environment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer">
+        <div class="logo">
+            <img src="Resources/Logo (No Background).png">
+            <h3>TECH <span>BESTIE</span></h3>
+        </div>
+                <p class="subtext">
+                    Tech Bestie offers smart solutions in web, mobile, IT, <br>
+                    and data to help your business thrive.
+                </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>ABOUT US</h4>
+            <ul>
+                <li><a href="TECHBESTIE_COMPANY.html">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html">Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SUPPORT</h4>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SOCIALS</h4>
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank"><i><img src="Resources/facebook-logo.svg"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i><img src="Resources/instagram-logo.svg"></i></a>
+                <a href="https://www.x.com/" target="_blank"><i><img src="Resources/x-logo.svg"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank"><i></i><img src="Resources/tiktok-logo.svg"></a>
+            </div>
+            <div class="footer-contact">
+            <p>techbestie@gmail.com</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+        
+        <div class="footer-container">
+            <p>2025 - All Rights Reserved</p>
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms & Conditions</a>
+            </p>
+        </div>
+</body>
+</html>

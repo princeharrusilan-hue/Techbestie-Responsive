@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Bestie</title>
+    <link rel="icon" href="Resources/TECH BESTIE Favicon.ico">
+    <link rel="stylesheet" href="TECHBESTIE_MAIN.css">
+    <script src="TECHBESTIE_MAIN.js" defer></script>
+    <link rel="stylesheet" href="responsive.css">
+</head>
+<script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('success') === '1') {
+        alert('Request sent successfully!');
+    }
+</script>
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="nav-items">
+            <div class="logo-icon">
+                <img src="Resources/Logo (No Background).png" alt="Tech Bestie Logo">
+            </div>
+            <a href="TECHBESTIE_MAIN.html" target="_self"><h1 class="brand-name">TECH<span>BESTIE</span></h1></a>
+
+            <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="pages">Menu</button>
+            <ul class="nav-links" id="pages">
+                <li><a aria-current="page" href="TECHBESTIE_MAIN.html" target="_self">Home</a></li>
+                <li><a href="TECHBESTIE_COMPANY.html" target="_self">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html" target="_self">Team</a></li>
+                <li><a href="TECHBESTIE_FAQS.html" target="_self">FAQS</a></li>
+            </ul>
+
+            <div class="button-container">
+                <button id="openModal" class="icon-bg">
+                    <img src="Resources/envelope-light.svg" alt="Request service" class="envelope_open"> <span>Request Service</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-------Main Page------->
+    <div class="Margins">
+    <main class="mainpg">
+        <div class="container">
+        <div class="bestie">
+            <h1>Bringing the <span>Bestie-est</span> <br>IT Solutions</h1>
+            <p>We speak your language, solve your problems, 
+            and always have your back—just like a true 
+            <span>bestie</span> in <br>the digital world.</p>
+        </div>
+        <div class="landing-image">
+            <img src="Resources/Image for landing page.png" alt="landingpage-icon">
+        </div>
+        </div>
+    </main>
+
+    <!-------Stats Section------->
+    
+    <stats class="statsection">
+        <div class="stats">
+            <div class="icon"><img src="Resources/users-four-duotone.svg"></div>
+            <div class="numbers">1000<span class="plusicon">+</span></div>
+            <div class="labels">Happy Clients</div>
+        </div>
+        <div class="stats">
+            <div class="icon"><img src="Resources/certificate-duotone.svg"></div>
+            <div class="numbers">12</div>
+            <div class="labels">Years of Service</div>
+        </div>
+        <div class="stats">
+            <div class="icon"><img src="Resources/globe-hemisphere-west-duotone.svg"></div>
+            <div class="numbers">10<span class="plusicon">+</span></div>
+            <div class="labels">Countries Served</div>
+        </div>
+    </stats>
+    </div>
+
+    <div class="divider">
+        <div class="line-container">
+            <div class="line"></div>
+            <div class="arrows">
+            <span class="arrow"><img src="Resources/caret-down-bold.svg" alt=""></span>
+            <span class="arrow"><img src="Resources/caret-down-bold.svg" alt=""></span>
+            <span class="arrow"><img src="Resources/caret-down-bold.svg" alt=""></span>
+            </div>
+            <div class="line"></div>
+        </div>
+    </div>
+
+    <!-- PART 2 -->
+    <div class="top">
+        <div class="top-text-1">
+            <p>Our Core Services</p>
+        </div>
+        <div class="top-text-2">
+            <p>Our main services are designed to support your success at every step.</p>
+        </div>
+        <div class="top-box-container">
+            <div>
+                <div class="t-logo1">
+                    <img src="Resources/Mobile Dev.svg" alt="logo1">
+                </div>
+                <div class="t-logo-text-1">
+                    <p>MOBILE</p>
+                </div>
+                <div class="t-logo-text-1pt2">
+                    <p>DEVELOPMENT</p>
+                </div>
+                <div class="hidden-box">
+                    <p>We build responsive, user-friendly mobile apps that run smoothly on both Android
+                        and iOS devices.
+                    </p>
+                </div>
+            </div>
+            <div>
+                <div class="t-logo2">
+                    <img src="Resources/Web Dev.svg" alt="logo2">
+                </div>
+                <div class="t-logo-text-2">
+                    <p>WEB</p>
+                </div>
+                <div class="t-logo-text-2pt2">
+                    <p>DEVELOPMENT</p>
+                </div>
+                <div class="hidden-box">
+                    <p>We create fast, responsive, and, scalable websites tailored to your business goals.</p>
+                </div>
+            </div>
+            <div>
+                <div class="t-logo3">
+                    <img src="Resources/IT Support Services.svg" alt="logo3">
+                </div>
+                <div class="t-logo-text-3">
+                    <p>IT SUPPORT</p>
+                </div>
+                <div class="t-logo-text-3pt2">
+                    <p>SERVICES</p>
+                </div>
+                <div class="hidden-box">
+                    <p>We provide reliable technical support for both hardware and software issues to keep your
+                        systems running smoothly.
+                    </p>
+                </div>
+            </div>
+            <div>
+                <div class="t-logo4">
+                    <img src="Resources/Data Services.svg" alt="logo4">
+                </div>
+                <div class="t-logo-text-4">
+                    <p>DATA ANALYTICS</p>
+                </div>
+                <div class="t-logo-text-4pt2">
+                    <p>SERVICES</p>
+                </div>
+                <div class="hidden-box">
+                    <p>We turn raw data into meaningful insights to help you  make smarter, data-driven decisions.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="bottom">
+        <div class="bottom-text-1">
+            <p>Tools Behind the Build</p>
+        </div>
+        <div class="bottom-text-2">
+            <p>We build with trusted technologies to deliver digital solutions.</p>
+        </div>
+        <div class="slider-container">
+            <div class="bot-box-container" id='bot-box-container'>
+                <div>
+                    <div class="b-logo1">
+                        <img src="Resources/python.png" alt="logo1">
+                    </div>
+                    <div class="b-logo1-text">
+                        <p>Python</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo2">
+                        <img src="Resources/java.png" alt="logo2">
+                    </div>
+                    <div class="b-logo2-text">
+                        <p>Java</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo3">
+                        <img src="Resources/js.png" alt="logo3">
+                    </div>
+                    <div class="b-logo3-text">
+                        <p>Javascript</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo4">
+                        <img src="Resources/php.png" alt="logo4">
+                    </div>
+                    <div class="b-logo5-text">
+                        <p>PHP</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo5">
+                        <img src="Resources/mysql.png" alt="logo5">
+                    </div>
+                    <div class="b-logo5-text">
+                        <p>MySQL</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo6">
+                        <img src="Resources/html.png" alt="logo6">
+                    </div>
+                    <div class="b-logo6-text">
+                        <p>HTML</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo7">
+                        <img src="Resources/css.png" alt="logo7">
+                    </div>
+                    <div class="b-logo7-text">
+                        <p>CSS</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo8">
+                        <img src="Resources/figma.png" alt="logo8">
+                    </div>
+                    <div class="b-logo8-text">
+                        <p>Figma</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo1">
+                        <img src="Resources/python.png" alt="logo1">
+                    </div>
+                    <div class="b-logo1-text">
+                        <p>Python</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo2">
+                        <img src="Resources/java.png" alt="logo2">
+                    </div>
+                    <div class="b-logo2-text">
+                        <p>Java</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo3">
+                        <img src="Resources/js.png" alt="logo3">
+                    </div>
+                    <div class="b-logo3-text">
+                        <p>Javascript</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo4">
+                        <img src="Resources/php.png" alt="logo4">
+                    </div>
+                    <div class="b-logo5-text">
+                        <p>PHP</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo5">
+                        <img src="Resources/mysql.png" alt="logo5">
+                    </div>
+                    <div class="b-logo5-text">
+                        <p>MySQL</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo6">
+                        <img src="Resources/html.png" alt="logo6">
+                    </div>
+                    <div class="b-logo6-text">
+                        <p>HTML</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo7">
+                        <img src="Resources/css.png" alt="logo7">
+                    </div>
+                    <div class="b-logo7-text">
+                        <p>CSS</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo8">
+                        <img src="Resources/figma.png" alt="logo8">
+                    </div>
+                    <div class="b-logo8-text">
+                        <p>Figma</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo1">
+                        <img src="Resources/python.png" alt="logo1">
+                    </div>
+                    <div class="b-logo1-text">
+                        <p>Python</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo2">
+                        <img src="Resources/java.png" alt="logo2">
+                    </div>
+                    <div class="b-logo2-text">
+                        <p>Java</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo3">
+                        <img src="Resources/js.png" alt="logo3">
+                    </div>
+                    <div class="b-logo3-text">
+                        <p>Javascript</p>
+                    </div>
+                </div>
+                <div>
+                    <div class="b-logo4">
+                        <img src="Resources/php.png" alt="logo4">
+                    </div>
+                    <div class="b-logo5-text">
+                        <p>PHP</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PART 3 -->
+    <div class="part3-center-container">
+        <h1>What We Build, What We Do</h1>
+        <p>From web and mobile apps to IT support and data solutions — we turn ideas <br>
+            into real, working tech that helps businesses grow.</p>
+            
+    <div class="part3-card">
+        <div class="carousel-image-holder">
+            <img id="carousel-prev" class="carousel-side" src="" alt="Previous">
+            <img id="carousel-image" class="carousel-center" src="Resources/Food Website.png" alt="Food Website">
+            <img id="carousel-next" class="carousel-side" src="" alt="Next">
+        </div>
+        <div class="carousel-label" aria-live="polite"></div>
+        <div class="carousel-controls">
+            <button type="button" aria-label="Previous project" class="carousel-arrow"><svg width="24" height="24" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+            <button type="button" aria-label="Next project" class="carousel-arrow"><svg width="24" height="24" viewBox="0 0 24 24"><polyline points="9 6 15 12 9 18" stroke="#222" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        </div>
+    </div>
+
+    <!-- PART 4-->
+    <div class="main-container">
+        <div class="left-section">
+            <div class="team-avatars">
+                <img src="Resources/Dex-smol.png" alt="member1">
+                <img src="Resources/Zack-smol.png" alt="member2">
+                <img src="Resources/Chad-smol.png" alt="member3">
+                <img src="Resources/Dar-smol.png" alt="member4">
+                <img src="Resources/LJ-smol.png" alt="member5">
+                <img src="Resources/Gen-smol.png" alt="member6">
+                <img src="Resources/Ian-smol.png" alt="member7">
+
+                <img class="prince-mini" src="Resources/Prince.webp" alt="Prince Harry A. Silan">
+            </div>
+            <div class="main-text">
+                <p class="top-text">WHY US?</p>
+                <p class="bottom-text">We combine technical expertise,
+                    creativity, and reliable support to deliver IT solutions
+                    that truly work.</p>
+            </div>
+        </div>
+
+        <div class="right-side">
+            <div class="stat-container">
+                <div class="stat-box1">
+                    <div class="stat-icon">
+                        <img src="Resources/users-four-duotone.svg" alt="logo1">
+                    </div>
+
+                    <div class="stat-content">
+                        <div class="stat-number1">0<span class="seperate-color">+</span></div>
+                        <div class="stat-label">Satisfied Clients</div>
+                    </div>
+                </div>
+
+                <div class="bottom-boxes">
+                    <div class="stat-box2">
+                        <div class="stat-icon">
+                            <img src="Resources/certificate-duotone.svg" alt="logo2">
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number2">0</div>
+                            <div class="stat-label">Years of Service</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-box3">
+                        <div class="stat-icon">
+                            <img src="Resources/globe-hemisphere-west-duotone.svg" alt="logo3">
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number3">0<span class="seperate-color">+</span></div>
+                            <div class="stat-label">Countries Served</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- REVIEWS -->
+        <div class="main-review">
+            <div class="main-text">
+                <p class="main-title">What <span>Our Clients</span> Say <br>About Our Services</p>
+                <p class="main-description">Discover how our tailored IT solutions and dedicated support <br>helped
+                    businesses achieve lasting success.</p>
+            </div>
+            <div class="slider-buttons">
+                <button class="prev-btn" aria-label="Previous review">&#8592;</button>
+                <button class="next-btn" aria-label="Next review">&#8594;</button>
+            </div>
+            <div class="reviews">
+                <div>
+                    <div class="review1">
+                        <img src="Resources/quotes-fill.svg" alt="logo1" class="quote">
+                        <img src="Resources/star-fill.svg" alt="star1" class="stars1">
+                        <img src="Resources/star-fill.svg" alt="star2" class="stars2">
+                        <img src="Resources/star-fill.svg" alt="star3" class="stars3">
+                        <img src="Resources/star-fill.svg" alt="star4" class="stars4">
+                        <img src="Resources/star-fill.svg" alt="star5" class="stars5">
+                        <p>Their team was incredibly responsive and professional throughout our entire project.
+                            They quickly understood our needs and delivered a reliable solution that exceeded
+                            expectations. Highly recommended!</p>
+                        <div class="customer">
+                            <img src="Resources/review1.png" alt="customer1">
+                            <p class="customertext">Anna Rodrigez <br><span>Operations Manager</span></p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="review2">
+                        <img src="Resources/quotes-fill.svg" alt="logo1" class="quote">
+                        <img src="Resources/star-fill.svg" alt="star1" class="stars1">
+                        <img src="Resources/star-fill.svg" alt="star2" class="stars2">
+                        <img src="Resources/star-fill.svg" alt="star3" class="stars3">
+                        <img src="Resources/star-fill.svg" alt="star4" class="stars4">
+                        <img src="Resources/star.svg" alt="star5" class="stars5">
+                        <p>Working with this IT service company has streamlined our internal systems and improved
+                            our
+                            efficiency.
+                            Their support team is knowledgeable, quick to respond, and always willing to go the
+                            extra
+                            mile.</p>
+                        <div class="customer">
+                            <img src="Resources/review2.png" alt="customer2">
+                            <p class="customertext">James Thompson<br><span>CEO - TechCore Solutions<span></p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="review3">
+                        <img src="Resources/quotes-fill.svg"logo1" class="quote">
+                        <img src="Resources/star-fill.svg" alt="star1" class="stars1">
+                        <img src="Resources/star-fill.svg" alt="star2" class="stars2">
+                        <img src="Resources/star-fill.svg" alt="star3" class="stars3">
+                        <img src="Resources/star-fill.svg" alt="star4" class="stars4">
+                        <img src="Resources/star-fill.svg" alt="star5" class="stars5">
+                        <p>From consultation to implementation, their process was smooth and transparent. The custom
+                            software they
+                            developed fits perfectly with our business workflow.</p>
+                        <div class="customer3">
+                            <img src="Resources/review3.png" alt="customer3">
+                            <p class="customertext">Maria Lopez<br><span>Project Coordinator<span></p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="review4">
+                        <img src="Resources/quotes-fill.svg" alt="logo1" class="quote">
+                        <img src="Resources/star-fill.svg" alt="star1" class="stars1">
+                        <img src="Resources/star-fill.svg" alt="star2" class="stars2">
+                        <img src="Resources/star-fill.svg" alt="star3" class="stars3">
+                        <img src="Resources/star-fill.svg" alt="star4" class="stars4">
+                        <img src="Resources/star-fill.svg" alt="star5" class="stars5">
+                        <p>We partnerned with them to revamp our cybersecurity infrastructure. Their attention to
+                            detail
+                            and industry insight gave
+                            us full confidence. Excellent results and outstanding communication.
+                        </p>
+                        <div class="customer3">
+                            <img src="Resources/review4.png" alt="customer4">
+                            <p class="customertext">Edward Kim<br><span>IT Director<span></p>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div class="review5">
+                        <img src="Resources/quotes-fill.svg" alt="logo1" class="quote">
+                        <img src="Resources/star-fill.svg" alt="star1" class="stars1">
+                        <img src="Resources/star-fill.svg" alt="star2" class="stars2">
+                        <img src="Resources/star-fill.svg" alt="star3" class="stars3">
+                        <img src="Resources/star-fill.svg" alt="star4" class="stars4">
+                        <img src="Resources/star.svg" alt="star5" class="stars5">
+                        <p>Professional, efficient, and innovative — they truly understand what businesses need from
+                            a
+                            modern
+                            IT partner. We've seen real improvements in our systems and support since switching to
+                            their
+                            services.</p>
+                        <div class="customer">
+                            <img src="Resources/review5.png" alt="customer5">
+                            <p class="customertext">Samantha Davis<br><span>General Manager<span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer">
+        <div class="logo">
+            <img src="Resources/Logo (No Background).png">
+            <h3>TECH <span>BESTIE</span></h3>
+        </div>
+                <p class="subtext">
+                    Tech Bestie offers smart solutions in web, mobile, IT, <br>
+                    and data to help your business thrive.
+                </p>
+        </div>
+
+        <div class="footer-column">
+            <h4>ABOUT US</h4>
+            <ul>
+                <li><a href="TECHBESTIE_COMPANY.html">Company</a></li>
+                <li><a href="TECHBESTIE_TEAM.html">Team</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SUPPORT</h4>
+            <ul>
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Terms of Service</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>SOCIALS</h4>
+            <div class="socials">
+                <a href="https://www.facebook.com" target="_blank"><i><img src="Resources/facebook-logo.svg"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i><img src="Resources/instagram-logo.svg"></i></a>
+                <a href="https://www.x.com/" target="_blank"><i><img src="Resources/x-logo.svg"></i></a>
+                <a href="https://www.tiktok.com/" target="_blank"><i></i><img src="Resources/tiktok-logo.svg"></a>
+            </div>
+            <div class="footer-contact">
+            <p>techbestie@gmail.com</p>
+            </div>
+        </div>
+        </div>
+    </footer>
+        
+        <div class="footer-container">
+            <p>2025 - All Rights Reserved</p>
+            <p>
+                <a href="#">Privacy Policy</a> |
+                <a href="#">Terms & Conditions</a>
+            </p>
+        </div>
+
+    <!-- REQUEST SERVICE 5 -->
+    <div id="myModal" class="modal-request">
+        <div class="modal-content-request" role="dialog" aria-modal="true" aria-label="Request service">
+            <button type="button" aria-label="Close" class="close-btn" id="closeModal">&times;</button>
+            <div class="katawan">
+                <div class="container-request">
+                    <div class="form-box">
+                        <h2><span class="highlight">TOGETHER</span>, WE CAN BRING<br />YOUR VISION TO LIFE</h2>
+                        <form id="visionForm" action="submit_form.php" method="POST">
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="FirstName" name="first_name" type="text" placeholder="First Name" required />
+                                <label for="FirstName">First Name <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="LastName" name="last_name" type="text" placeholder="Last Name" required />
+                                <label for="LastName">Last Name <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <input id="Phone" name="phone_number" type="tel" placeholder="+63 -----------" required />
+                                <label for="Phone">Phone Number <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <input id="Email" name="email" type="email" placeholder="example@gmail.com" required />
+                                <label for="Email">Email <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-row">
+                            <div class="input-field">
+                                <select id="Service" name = "service" required>
+                                <option disabled selected>Choose Service</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Mobile App Development">Mobile App Development</option>
+                                <option value="IT Support Services">IT Support Services</option>
+                                <option value="Data Analytics Services">Data Analytics Services</option>
+                                </select>
+                                <label>Service <span class="required">*</span></label>
+                            </div>
+                            <div class="input-field">
+                                <select id="Budget" name="budget" required>
+                                <option disabled selected>Please Select</option>
+                                <option value="$300 - $500">$300 - $500</option>
+                                <option value="$500 - $1000">$500 - $1000</option>
+                                <option value="$1000+">$1000+</option>
+                                </select>
+                                <label>Budget <span class="required">*</span></label>
+                            </div>
+                            </div>
+                            <div class="input-field">
+                            <textarea id="Description" name="description" placeholder="How can we help you?" required></textarea>
+                            <label for="Description">Description <span class="required">*</span></label>
+                            </div>
+                            <button id="submit" type="submit">SUBMIT<img class="plain" src="Resources/paper-plane-tilt.svg" alt="send"></button>
+                        </form>
+                    </div>
+                        <div class="image-box">
+                            <img src="Resources/Logo (No Background).png" alt="Tech Icon" />
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
