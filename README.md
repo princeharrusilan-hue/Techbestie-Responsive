@@ -65,3 +65,7 @@ The [PHP handler](submit_form.php) expects MySQLi and a local database named `te
 | [Resources](Resources/) | Portraits, graphics, fonts, and audio |
 
 The screenshots show a student project. The sample client counts and testimonials illustrate the design.
+
+---
+
+© 2026 Prince Harry Silan (PrinsHarrySilan) · [MIT License](LICENSE)
