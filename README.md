@@ -1,5 +1,7 @@
 # TechBestie
 
+[![Sponsor via GCash](https://raw.githubusercontent.com/princeharrusilan-hue/Chestpenser/main/docs/sponsor.svg)](https://github.com/princeharrusilan-hue/Chestpenser/blob/main/SPONSOR.md)
+
 TechBestie is a responsive IT services website built by an eight-member student team. Visitors can compare web and mobile development, IT support, and data analytics services, browse sample projects, and describe what they need in a service request.
 
 ![TechBestie desktop homepage with the main navigation, service request button, and illustrated workspace](docs/home.png)
